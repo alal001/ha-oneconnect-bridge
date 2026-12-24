@@ -17,8 +17,11 @@
 ## Fork 说明
 
 1、修改 business/adapters/temperature 增加别名"inWaterTemp"，不影响原代码
+
 2、新增 business/adapters/Nocold 支持零冷水
+
 3、修改 default_mapping 添加热水器示例
+
 4、修改 README
 
 ## 项目说明
