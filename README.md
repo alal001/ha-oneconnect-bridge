@@ -14,6 +14,13 @@
   <img src="https://img.shields.io/badge/Home%20Assistant-Custom%20Integration-41BDF5" alt="Home Assistant Custom Integration" />
 </p>
 
+## Fork 说明
+
+1、修改 business/adapters/temperature 增加别名"inWaterTemp"，不影响原代码
+2、新增 business/adapters/Nocold 支持零冷水
+3、修改 default_mapping 添加热水器示例
+4、修改 README
+
 ## 项目说明
 
 OneConnect Bridge 是一个运行在 Home Assistant 中、基于 OneConnect 技术栈并对接华为私有业务链路的 Python 网关实现。
